@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Basics</title>
+  <style>
+    body {
+      background-color: pink;
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      color: white;
+      text-align: center;
+      font-size: 3em;
+    }
+    .shops {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+      margin: 30px 0;
+    }
+    .shop-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .shop-item img {
+      width: 240px;
+      height: 160px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+    .shop-item a {
+      color: #0000EE;
+      font-size: 1.1em;
+    }
+    hr {
+      border: none;
+      border-top: 2px solid #333;
+      width: 100%;
+      margin: 24px 0;
+    }
+    .footer {
+      text-align: right;
+      font-style: italic;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+  <h1>★ Online Shops ★</h1>
+
+  <div class="shops">
+    <div class="shop-item">
+      <img src="URL_รูปร้านที่_1" alt="Shop 1" />
+      <a href="https://www.amazon.com">Amazon</a>
+    </div>
+    <div class="shop-item">
+      <img src="URL_รูปร้านที่_2" alt="Shop 2" />
+      <a href="https://shopee.co.th">Shopee</a>
+    </div>
+  </div>
+
+  <hr />
+
+  <div class="footer">&copy; pawongya 2026</div>
+</body>
+</html>
